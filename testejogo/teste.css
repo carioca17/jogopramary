@@ -1,0 +1,33 @@
+body {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #eee;
+}
+
+canvas {
+  border: 2px solid black;
+  display: block;
+  margin: 20px auto;
+  background: #d3d3d3;
+}
+
+#gameOver {
+  font-size: 28px;
+  font-weight: bold;
+  color: red;
+  display: none;
+}
+
+#fase, #missao {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 5px;
+}
+
+#conquista {
+  font-size: 18px;
+  font-weight: bold;
+  color: gold;
+  margin: 5px;
+}
